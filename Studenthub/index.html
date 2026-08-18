@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div id="notification" class="notification">
+    Welcome to StudentHub!
+    <button onclick="closeNotification()">×</button>
+</div>
+    <header class="home-header">
+
+        <div>
+            <h1>StudentHub</h1>
+            <p>Your complete student portal</p>
+        </div>
+
+        <button class="menu-button" onclick="toggleMenu()">☰</button>
+        <button class="theme-button" onclick="toggleTheme()">🌙</button>
+
+<nav id="main-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+</nav>
+
+    </header>
+
+    <main>
+<img class="campus-image" src="image/campus.png" alt="College Campus">
+        <section class="hero">
+
+            <div class="hero-content">
+                <h2>Welcome to StudentHub</h2>
+
+                <p>
+                    Manage your academic activities, attendance,
+                    timetable, events and campus information
+                    from one place.
+                </p>
+
+                <div class="hero-buttons">
+    <a href="login.html">
+        <button>Student Login</button>
+    </a>
+
+    <a href="register.html">
+        <button>Create Account</button>
+    </a>
+
+    <button onclick="openModal()">View Welcome Message</button>
+</div>
+            </div>
+
+        </section>
+
+        <section class="features">
+
+            <article>
+                <h3>Academic</h3>
+                <p>Access attendance, timetable and study materials.</p>
+            </article>
+
+            <article>
+                <h3>Events</h3>
+                <p>Stay updated with college events and activities.</p>
+            </article>
+
+            <article>
+                <h3>Notifications</h3>
+                <p>Receive important college announcements.</p>
+            </article>
+
+        </section>
+<div id="modal" class="modal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" onclick="closeModal()">×</button>
+
+        <h2>Welcome to StudentHub!</h2>
+
+        <p>
+            StudentHub helps you manage your academic
+            activities and campus information easily.
+        </p>
+
+        <button onclick="closeModal()">Close</button>
+
+    </div>
+
+</div>
+<section class="slider">
+
+    <h2>StudentHub Highlights</h2>
+
+    <div class="slide active">
+        <img src="image/campus.png" alt="College Campus">
+        <h3>Our Campus</h3>
+        <p>Explore the StudentHub college campus.</p>
+    </div>
+
+    <div class="slide">
+        <img src="image/student.png" alt="Students">
+        <h3>Student Life</h3>
+        <p>Connect with students and enjoy campus activities.</p>
+    </div>
+
+    <div class="slide">
+        <img src="image/events.png" alt="College Events">
+        <h3>College Events</h3>
+        <p>Stay updated with upcoming college events.</p>
+    </div>
+
+    <div class="slider-buttons">
+        <button onclick="previousSlide()">Previous</button>
+        <button onclick="nextSlide()">Next</button>
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 StudentHub</p>
+    </footer>
+<script src="js/script.js"></script>
+</body>
+</html>
